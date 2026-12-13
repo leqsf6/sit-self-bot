@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nexus Self-Bot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <div class="container">
+    <header>
+      <div class="logo">⚡</div>
+      <h1>Nexus <span>Self-Bot</span></h1>
+      <p class="subtitle">Connecte ton compte Discord pour activer le self-bot</p>
+    </header>
+
+    <div class="card">
+      <label for="token">Token Discord</label>
+      <input type="password" id="token" placeholder="Colle ton token ici..." autocomplete="off"/>
+
+      <button id="connectBtn">
+        <span class="btn-text">Se connecter</span>
+        <span class="spinner hidden"></span>
+      </button>
+
+      <div id="status" class="status"></div>
+    </div>
+
+    <footer>
+      <p>🔒 Connexion sécurisée via l'API Discord</p>
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
